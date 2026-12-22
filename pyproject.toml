@@ -1,0 +1,9 @@
+[project]
+name = "time-series-forecasting"
+version = "0.1.0"
+description = "Notebook examples for time-series analysis and forecasting"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false
